@@ -4,11 +4,18 @@ from src.preprocessing import process_features_and_build_sequences
 
 def load_and_preprocess_data(
     target_crop,
+<<<<<<< HEAD
         
+=======
+>>>>>>> upstream/main
     soil_path="data/processed/nepal_75_districts_soil_dataset.csv",
     climate_path="data/processed/nepal_district_climate_1979_2024.csv",
     yield_path="data/processed/crops-yield-1979-2024.csv",
     sequence_length=12,
+<<<<<<< HEAD
+=======
+    return_metadata=False,
+>>>>>>> upstream/main
 ):
     # 1. Load Datasets
     soil_df = pd.read_csv(soil_path)
@@ -27,4 +34,5 @@ def load_and_preprocess_data(
         yield_df=yield_df,
         target_crop=target_crop,
         sequence_length=sequence_length,
+        return_metadata=return_metadata,
     )
